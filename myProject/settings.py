@@ -117,3 +117,6 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 # added manually
+STATICFILES_DIRS = [
+    BASE_DIR / "static",
+]
